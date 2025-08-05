@@ -21,7 +21,7 @@ https://mquartzo.github.io/Sistema-Panic-Button/
 
 
 
-<img width="1044" height="572" alt="Image" src="https://github.com/user-attachments/assets/f71e8fc4-400c-4de9-b75e-296f9256671d" />
+<img width="1044" height="572" alt="Image" src="https://github.com/user-attachments/assets/f71e8fc4-400c-4de9-b75e-296f9256671d" /> 
 
 
 
