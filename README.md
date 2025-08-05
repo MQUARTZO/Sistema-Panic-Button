@@ -17,16 +17,15 @@ https://mquartzo.github.io/Sistema-Panic-Button/
 
 
 
-<img width="1088" height="822" alt="Opera Instantâneo_2025-07-28_160133_gemini google com" src="https://github.com/user-attachments/assets/2a011ffe-6836-4ee9-b43f-2c6d5c1d5fcc" />
+<img width="1228" height="607" alt="Image" src="https://github.com/user-attachments/assets/b22a6843-a329-4a8f-9d3b-5f368495779f" />
 
 
 
-<img width="1088" height="883" alt="Opera Instantâneo_2025-07-28_160213_gemini google com" src="https://github.com/user-attachments/assets/688e9463-36ae-402c-9391-5e9caaf159d1" />
+<img width="1044" height="572" alt="Image" src="https://github.com/user-attachments/assets/f71e8fc4-400c-4de9-b75e-296f9256671d" />
 
 
 
-<img width="1143" height="955" alt="Opera Instantâneo_2025-07-28_160328_gemini google com" src="https://github.com/user-attachments/assets/c845c616-b1bf-4488-b3b0-fde2a0eed686" />
-
+<img width="1041" height="590" alt="Image" src="https://github.com/user-attachments/assets/91def73c-e55e-43e5-b45a-88cff8c7f1ed" />
 
 🎯 Sobre o Projeto
 
